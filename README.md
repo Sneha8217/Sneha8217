@@ -11,7 +11,6 @@ I am computer science and engineering student
 ![](https://github-readme-stats.vercel.app/api?username=sneha8217&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=sneha8217&theme=gruvbox_light&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=sneha8217&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
-
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=sneha8217&theme=merko&no-frame=false&no-bg=false&margin-w=4)
 
